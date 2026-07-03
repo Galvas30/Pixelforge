@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/em-breve.html" },
+    { "source": "/(.*)", "destination": "/em-breve.html" }
+  ]
+}
